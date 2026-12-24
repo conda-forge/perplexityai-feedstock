@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.51.1"
+  version: "0.52.0"
 
 package:
   name: perplexityai
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/perplexityai/perplexity-py/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 175758e50b74e14efce34c33b144f5501f76ca39c004b50e53697256c7bd7a61
+  sha256: 73bf7741c170d785f035a2c7dbc23685e11c41f8f74715106e7e68decfab548b
   # https://github.com/perplexityai/perplexity-py/pull/120
   patches:
     - license.patch
